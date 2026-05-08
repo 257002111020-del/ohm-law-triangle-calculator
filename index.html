@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hukum Ohm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+
+  <h1>Kalkulator Hukum Ohm</h1>
+
+  <div class="segitiga">
+
+    <div class="v">V</div>
+
+    <div class="bawah">
+      <div class="i">I</div>
+      <div class="r">R</div>
+    </div>
+
+  </div>
+
+  <input type="number" id="v" placeholder="Masukkan Volt">
+
+  <input type="number" id="i" placeholder="Masukkan Arus">
+
+  <input type="number" id="r" placeholder="Masukkan Hambatan">
+
+  <button onclick="hitung()">
+    Hitung
+  </button>
+
+  <div class="hasil">
+
+    <p>Volt : <span id="hv">-</span></p>
+
+    <p>Arus : <span id="hi">-</span></p>
+
+    <p>Hambatan : <span id="hr">-</span></p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
